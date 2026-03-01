@@ -1,0 +1,14 @@
+{% extends "assets/base.html" %}
+
+{% block content %}
+<h2>Add Maintenance Record</h2>
+
+<form method="post">
+    {% csrf_token %}
+    {{ form.as_p }}
+    <button type="submit">Save</button>
+</form>
+
+<a href="{% url 'asset-list' %}">Back to Asset List</a>
+
+{% endblock %}
